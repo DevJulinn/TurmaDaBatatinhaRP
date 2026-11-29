@@ -71,13 +71,13 @@ Turma da batatinha City
 
 # 📃 CRÉDITOS e LINCENÇA:
 
-## 💼 Equipe de Turma da Batatinha RP
+### 💼 Equipe de Turma da Batatinha RP
 
 - Dev: **NotJulinn** (`@JulioRobloxPlayOfici`) - https://www.roblox.com/pt/users/4245986262/profile
 - Admin: **Unadedy_Valentine** (`@WINNYRBU`) - https://www.roblox.com/pt/users/8401630639/profile
-- Admin: **xLorenzopro** (`@@lorenzo_bonitao29`) - https://www.roblox.com/pt/users/4854857325/profile
+- Admin: **xLorenzopro** (`@lorenzo_bonitao29`) - https://www.roblox.com/pt/users/4854857325/profile
 
-## 📃 LICENÇA
+### 📃 LICENÇA
 
 Este projeto é **Open Source** e de uso livre. Você tem total liberdade para:
 
