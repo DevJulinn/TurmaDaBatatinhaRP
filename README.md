@@ -89,4 +89,4 @@ Este projeto é **Open Source** e de uso livre. Você tem total liberdade para:
 
 **Sinta-se livre para explorar, modificar e desenvolver o projeto como quiser!**
 
-Não é necessário pedir autorização prévia.
+Não é necessário pedir autorização prévia. Para baixar o repositório, aperte em `Code` e depois em **Download .zip**
