@@ -18,7 +18,7 @@ Este repositório contém os arquivos de desenvolvimento do jogo.
 
 ## 🗃️ Assets:
 
-**Versões do Jogo Listadas**:
+#### **🌱 Versões do Jogo Listadas**:
 
 - Turma da Batatinha RP `v9.0` (.EXE)
 - Turma da Batatinha RP `v9.0`
@@ -36,20 +36,57 @@ Este repositório contém os arquivos de desenvolvimento do jogo.
 - Turma da Batatinha RP `v14.0` (Dia das Mães 2026)
 - Turma da Batatinha RP `v15.0` (Festa Junina)
 
-**Versões City**:
+#### **🏠 Versões City**:
 
 - Turma da Batatinha City `Beta 1`
 - Turma da Batatinha City `Beta 2`
 
-**Icones:**
+#### **📸 Icones:**
 
 Turma da Batatinha RP
+
 ![logo](icon/tdb16.webp)
 
 Turma da batatinha City
+
 ![logo](icon/cityBt2.webp)
 
-**Thumbs:**
+### **🖼️ Thumbs:**
 
-Turma da Batatinyha RP
+# 🌱 Turma da Batatinha RP
 
+![thumb](thumbs/1.png)
+![thumb](thumbs/2.png)
+
+![thumb](thumbs/3.png)
+![thumb](thumbs/4.png)
+
+# 🏠 Turma da Batatinha City
+
+![thumb](thumbs/city/1.png)
+![thumb](thumbs/city/2.png)
+![thumb](thumbs/city/3.png)
+
+
+
+# 📃 CRÉDITOS e LINCENÇA:
+
+## 💼 Equipe de Turma da Batatinha RP
+
+- Dev: **NotJulinn** (`@JulioRobloxPlayOfici`) - https://www.roblox.com/pt/users/4245986262/profile
+- Admin: **Unadedy_Valentine** (`@WINNYRBU`) - https://www.roblox.com/pt/users/8401630639/profile
+- Admin: **xLorenzopro** (`@@lorenzo_bonitao29`) - https://www.roblox.com/pt/users/4854857325/profile
+
+## 📃 LICENÇA
+
+Este projeto é **Open Source** e de uso livre. Você tem total liberdade para:
+
+- 📋 Copiar e redistribuir o projeto.
+- 🛠️ Modificar e criar versões derivadas (Modded).
+- 🚀 Publicar e compartilhar suas próprias versões.
+- 🌐 Fazer Forks e desenvolver novas funcionalidades.
+- 💻 Utilizar o projeto para fins pessoais ou comerciais.
+
+**Sinta-se livre para explorar, modificar e desenvolver o projeto como quiser!**
+
+Não é necessário pedir autorização prévia.
